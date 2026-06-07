@@ -8,3 +8,10 @@ La rama master tiene 12 commits
 
 ¿Qué había en la línea 25 de la clase Entornos3T2 cuando se guardó la revisión llamada “versión final”? 
 String[] listadoPakemon = {"Staryu", "Mew", "Pikachu", "Charmander", "Lapras", "Gyarados"};
+
+Imagina que mientras has hecho todo esto, otro compañero ha estado tocando los mismos ficheros y “os pisáis” en vuestras modificaciones. ¿Qué ocurriría al intentar subir ambos las modificaciones a GitHub? ¿Cómo se resolvería? Explícalo en respuestas.txt.
+Si dos personas modifican los mismos archivos y una sube sus cambios antes que la otra, cuando la segunda intente hacer push, Git rechazará la operación porque el repositorio remoto contiene cambios más recientes.
+
+Para resolverlo, la segunda persona debe realizar un git pull para integrar los cambios. Si ambos han modificado las mismas líneas, Git generará un conflicto de fusión y marcará las partes afectadas para que el desarrollador decida manualmente cómo combinarlas.
+
+Una vez resuelto el conflicto, se guardan los cambios, se ejecuta git add, se crea el commit correspondiente y finalmente se hace git push al repositorio.
