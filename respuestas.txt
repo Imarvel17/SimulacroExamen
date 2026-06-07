@@ -1,0 +1,7 @@
+Inspecciona el proyecto en GitHub: 
+a.    ¿Cuántas ramas hay? 
+3, main, master, ramaPaco. 
+b.    ¿Cuál es la rama principal? 
+La rama principal es main. 
+c.    ¿Cuál es la rama más evolucionada, es decir, la que tiene más commits realizados y más recientes? 
+La rama master tiene 12 commits
